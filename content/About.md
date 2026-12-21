@@ -9,7 +9,6 @@ Namun saya menyesal tidak langsung mempraktekkan apa yang buku itu ajarkan sedin
 Sejak 2011 hingga 2019, saya terlena dengan gaya hidup konsumtif. Padahal, uang saku saat kuliah dan gaji dari bekerja sangat cukup untuk menabung saham di perusahaan baik setiap bulannya.
 
 Pada tahun 2020 saya memutuskan untuk fokus berinvestasi di saham dan properti untuk mengejar ketertinggalan saya di masa lalu. Menebus banyaknya kesalahan finansial yang pernah saya lakukan. Berinvestasi di saham menjadi sebuah keputusan terbaik yang pernah saya lakukan dalam hidup.
-
 ### Strategi Investasi
 
 Saya berinvestasi saham menggunakan metode yang sangat membosankan, yaitu **Dividend Investing**. Jadi saya hanya memilih saham-saham dengan fundamental yang baik, serta rutin membagikan dividen dengan yield yang menarik.
@@ -33,7 +32,6 @@ Untuk mencapai target tersebut, saya menginvestasikan sekitar 40% dari penghasil
 Ada dua aset yang sedang saya perjuangkan saat ini, saham dan properti yang disewakan.
 
 Saham menjadi prioritas saya saat ini. Meskipun portofolio saham saya belum besar, namun sudah mampu memberikan penghasilan pasif dari dividen.
-
 ### Pengepul Saham
 
 Saya menyebut diri saya sebagai Pengepul Saham, karena kemampuan saya dalam membeli saham tidak lah banyak. Meski begitu, se-lot lebih baik daripada tidak sama sekali, bukan?
