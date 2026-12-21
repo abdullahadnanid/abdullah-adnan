@@ -12,6 +12,6 @@ Artinya, dalam satu tahun belum tentu saya membeli sepatu baru.
 
 Alasan saya jarang beli sepatu karena:
 
-- Berhemat
+- Hemat
 - Belum ada yang rusak
 - Empat sepatu di atas mengakomodir berbagai acara dan kegiatan yang saya hadiri
