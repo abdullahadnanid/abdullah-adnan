@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: "abdullahadnan.id",
+  baseUrl: abdullahadnan.id
   ignorePatterns:
     - private
     - templates
