@@ -1,5 +1,5 @@
 
-# The Growing Mind
+# Abdullah Adnan
 
 _Merawat ide, menghubungkan pengetahuan, dan terus bertumbuh._
 
