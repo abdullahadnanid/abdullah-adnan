@@ -9,3 +9,4 @@ Earning Per Share stabil dan bertumbuh
 
 Dengan memakai screener diatas, kita setidaknya sudah mendapatkan saham dari perusahaan yang sehat di Bursa Efek Indonesia.  
 
+[[Apa itu Saham]]

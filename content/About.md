@@ -1,3 +1,4 @@
+
 ### Salam kenal, saya Adnan.
 
 Saya berasal dari sebuah kota kecil di Jawa Barat. Lahir ke dunia pada tahun 1993, dan berhasil hidup sampai sekarang. Terimakasih saya ucapkan kepada orang tua, tuhan, dan saya sendiri. Latar belakang pendidikan saya adalah Sarjana Ilmu Komunikasi. Saat ini saya bekerja sebagai Staf Hubungan Masyarakat di sebuah kampus swasta.
