@@ -1,16 +1,15 @@
 ---
 title: Home
 ---
-
 Blog ini adalah jurnal perjalanan menuju Kemandirian Finansial melalui Investasi Saham dengan metode Dividend Investing.
 
 Selain Keuangan, blog ini juga akan membahas tentang Gaya Hidup, Hobi, dan Opini terhadap suatu hal.
 
 Tentang penulis bisa dibaca di halaman [[About]]
 
-Tulisan tentang Keuangan
+## Investasi dan Keuangan
 [[Cara Memilih Saham Untuk Dividend Investing]]
 
-Gaya Hidup
-[[Saya Hanya Memiliki Tiga Sepatu]]
+## Gaya Hidup & Filosofi
+[[Saya Hanya Memiliki Empat Sepatu]]
 

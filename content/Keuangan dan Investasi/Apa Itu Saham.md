@@ -1,10 +1,6 @@
 ---
 title: Apa Itu Saham
 date: 2026-12-22
-tags:
-  - investasi
-  - dividend-investing
-  - saham
 ---
 Saham merupakan surat berharga yang menjadi bukti kepemilikan seseorang pada sebuah [[Perusahaan Terbuka]].  
 ### Cara Membeli Saham
