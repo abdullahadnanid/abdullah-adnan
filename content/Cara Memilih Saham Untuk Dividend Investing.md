@@ -1,4 +1,4 @@
-Saat memilih saham untuk memperoleh dividen, saya biasanya menerapkan beberapa parameter berikut:
+Saat memilih Saham untuk memperoleh dividen, saya biasanya menerapkan beberapa parameter berikut:
 
 Price to Earning Ratio < 10
 Price to Book Value Ratio < 2 (Jika ada yang <1 lebih baik)
