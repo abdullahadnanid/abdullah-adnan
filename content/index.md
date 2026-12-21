@@ -1,8 +1,5 @@
-
 # Abdullah Adnan
 
-_Merawat ide, menghubungkan pengetahuan, dan terus bertumbuh._
+Blog ini adalah jurnal perjalanan menuju Kemandirian Finansial melalui Investasi Saham dengan metode Dividend Investing.
 
-Selamat datang di ruang dokumentasi pemikiran, pengalaman, dan hal-hal yang sedang saya pelajari.
-
-Tidak semua catatan di sini merupakan kesimpulan akhir. Sebagian adalah gagasan awal, eksperimen, dan proses belajar yang terus berkembang.
+Selain Keuangan, blog ini juga akan membahas tentang Gaya Hidup, Hobi, dan Opini terhadap suatu hal.
