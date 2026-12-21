@@ -11,3 +11,6 @@ Tentang penulis bisa dibaca di halaman [[About]]
 Tulisan tentang Keuangan
 [[Cara Memilih Saham Untuk Dividend Investing]]
 
+Gaya Hidup
+[[Saya Hanya Memiliki Tiga Sepatu]]
+
