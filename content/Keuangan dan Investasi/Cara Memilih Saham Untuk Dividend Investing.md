@@ -1,4 +1,4 @@
-Saat memilih [[Apa itu Saham\|Saham]] untuk memperoleh dividen, saya biasanya menerapkan beberapa parameter berikut:
+Saat memilih [[Apa Itu Saham\|Saham]] untuk memperoleh dividen, saya biasanya menerapkan beberapa parameter berikut:
 
 - Price to Earning Ratio < 10
 - Price to Book Value Ratio < 2 (Jika ada yang <1 lebih baik)

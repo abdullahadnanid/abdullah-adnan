@@ -1,5 +1,5 @@
 ---
-title: Cara Memilih Saham untuk Dividend Investing
+title: Apa Itu Saham
 date: 2026-12-22
 tags:
   - investasi
