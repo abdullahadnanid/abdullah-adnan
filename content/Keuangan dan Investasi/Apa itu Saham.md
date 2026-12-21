@@ -17,7 +17,7 @@ Setidaknya, ada beberapa strategi Investasi Saham yang saya ketahui dan pelajari
 
 Ketiganya memiliki pandangan yang berbeda, namun jika di telaah lebih dalam tetap memiliki kesamaan, yaitu mencari perusahaan yang sehat, bertumbuh, dan membayarkan dividen kepada investor.
 ### Cara Analisa Saham
-Ada beberapa parameter yang biasa saya lakukan saat memilih saham, bisa dibaca disini [[Public/Cara Memilih Saham Untuk Dividend Investing|Cara Memilih Saham Untuk Dividend Investing]]
+Ada beberapa parameter yang biasa saya lakukan saat memilih saham, bisa dibaca disini [[Public/Keuangan dan Investasi/Cara Memilih Saham Untuk Dividend Investing|Cara Memilih Saham Untuk Dividend Investing]]
 
 ### Buku Tentang Saham
 Berikut adalah buku yang saya rekomendasikan untuk belajar saham:
