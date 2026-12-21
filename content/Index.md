@@ -2,4 +2,8 @@ Blog ini adalah jurnal perjalanan menuju Kemandirian Finansial melalui Investasi
 
 Selain Keuangan, blog ini juga akan membahas tentang Gaya Hidup, Hobi, dan Opini terhadap suatu hal.
 
-Tentang penulis bisa dibaca di halaman [[About]] 
+Tentang penulis bisa dibaca di halaman [[About]]
+
+Tulisan tentang Keuangan
+[[Cara Memilih Saham Untuk Dividend Investing]]
+
