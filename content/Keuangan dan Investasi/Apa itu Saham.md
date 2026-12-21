@@ -1,3 +1,11 @@
+---
+title: Cara Memilih Saham untuk Dividend Investing
+date: 2026-12-22
+tags:
+  - investasi
+  - dividend-investing
+  - saham
+---
 Saham merupakan surat berharga yang menjadi bukti kepemilikan seseorang pada sebuah [[Perusahaan Terbuka]].  
 ### Cara Membeli Saham
 Untuk membeli saham hal pertama yang perlu kita lakukan adalah membuat akun di [[Sekuritas]]. Setelah membuka akun sekuritas baru kita bisa [[Cara Membeli Saham]] 
