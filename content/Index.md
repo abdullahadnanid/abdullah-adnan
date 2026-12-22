@@ -8,6 +8,7 @@ Selain Keuangan, blog ini juga akan membahas tentang Gaya Hidup, Hobi, dan Opini
 Tentang penulis bisa dibaca di halaman [[About]]
 
 ## Investasi dan Keuangan
+[[Apa Itu Saham]]
 [[Cara Memilih Saham Untuk Dividend Investing]]
 
 ## Gaya Hidup & Filosofi
